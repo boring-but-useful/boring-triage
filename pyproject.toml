@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
-  "openai==3.57.0",
+  "openai==3.66.0",
   "pydantic==2.14.4",
 ]
 
@@ -19,7 +19,7 @@ dev = [
   "mypy==2.4.1",
   "pip-audit==2.10.1",
   "pytest==9.2.0",
-  "ruff==0.17.6",
+  "ruff==0.17.7",
 ]
 
 [project.scripts]
